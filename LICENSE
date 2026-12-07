@@ -1,0 +1,13 @@
+Copyright (c) 2026 Yasemin Kılıç. All rights reserved.
+
+This repository is published for portfolio and evaluation purposes only.
+
+You may view and read the source code and the design document. You may not copy,
+modify, distribute, sublicense, or use any part of the code, art, design document,
+or other content in this repository, in whole or in part, for any purpose, without
+prior written permission from the copyright holder.
+
+Third-party components keep their own licenses:
+- Fonts in Assets/Resources/Fonts are licensed under the SIL Open Font License 1.1
+  (see the OFL-*.txt files next to each font).
+- Unity packages listed in Packages/manifest.json are licensed by their respective owners.
